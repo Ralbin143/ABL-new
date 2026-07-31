@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Restaurant Discovery</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#ea2a33",
+              "background-light": "#f8f6f6",
+              "background-dark": "#211111",
+            },
+            fontFamily: {
+              display: ["Plus Jakarta Sans", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="bg-background-light dark:bg-background-dark font-display">
+    <div
+      class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden text-stone-900 dark:text-stone-100"
+    >
+      <!-- Top App Bar -->
+      <div
+        class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-stone-200 dark:border-stone-800"
+      >
+        <div class="flex size-12 shrink-0 items-center justify-start">
+          <span
+            class="material-symbols-outlined text-stone-800 dark:text-stone-200"
+            >arrow_back</span
+          >
+        </div>
+        <h2
+          class="text-stone-900 dark:text-stone-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center"
+        >
+          Explore
+        </h2>
+        <div class="flex w-12 items-center justify-end">
+          <button
+            class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-stone-900 dark:text-stone-100 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+          >
+            <span class="material-symbols-outlined">map</span>
+          </button>
+        </div>
+      </div>
+      <!-- Search Bar -->
+      <div
+        class="px-4 py-3 bg-background-light dark:bg-background-dark sticky top-[72px] z-10"
+      >
+        <label class="flex flex-col min-w-40 h-12 w-full">
+          <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+            <div
+              class="text-stone-500 dark:text-stone-400 flex border-none bg-stone-100 dark:bg-stone-800 items-center justify-center pl-4 rounded-l-lg border-r-0"
+            >
+              <span class="material-symbols-outlined">search</span>
+            </div>
+            <input
+              class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-stone-900 dark:text-stone-100 focus:outline-0 focus:ring-0 border-none bg-stone-100 dark:bg-stone-800 focus:border-none h-full placeholder:text-stone-500 dark:placeholder:text-stone-400 px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+              placeholder="Search restaurants or cuisines"
+              value=""
+            />
+          </div>
+        </label>
+      </div>
+      <!-- Chips -->
+      <div
+        class="flex gap-3 px-4 pb-3 overflow-x-auto w-full [&amp;::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+      >
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/20 pl-4 pr-2"
+        >
+          <p class="text-primary text-sm font-medium leading-normal">Nearby</p>
+          <span class="material-symbols-outlined text-primary text-lg"
+            >expand_more</span
+          >
+        </button>
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-stone-100 dark:bg-stone-800 pl-4 pr-2"
+        >
+          <p
+            class="text-stone-800 dark:text-stone-200 text-sm font-medium leading-normal"
+          >
+            Italian
+          </p>
+          <span
+            class="material-symbols-outlined text-stone-800 dark:text-stone-200 text-lg"
+            >expand_more</span
+          >
+        </button>
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-stone-100 dark:bg-stone-800 pl-4 pr-2"
+        >
+          <p
+            class="text-stone-800 dark:text-stone-200 text-sm font-medium leading-normal"
+          >
+            Top Rated
+          </p>
+          <span
+            class="material-symbols-outlined text-stone-800 dark:text-stone-200 text-lg"
+            >expand_more</span
+          >
+        </button>
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-stone-100 dark:bg-stone-800 pl-4 pr-2"
+        >
+          <p
+            class="text-stone-800 dark:text-stone-200 text-sm font-medium leading-normal"
+          >
+            Open Now
+          </p>
+          <span
+            class="material-symbols-outlined text-stone-800 dark:text-stone-200 text-lg"
+            >expand_more</span
+          >
+        </button>
+        <button
+          class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-full bg-stone-100 dark:bg-stone-800 pl-4 pr-4"
+        >
+          <p
+            class="text-stone-800 dark:text-stone-200 text-sm font-medium leading-normal"
+          >
+            $$
+          </p>
+        </button>
+      </div>
+      <div class="flex flex-col gap-2 p-4 pt-2">
+        <!-- Card 1 -->
+        <div
+          class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-white dark:bg-background-dark shadow-sm overflow-hidden border border-stone-200 dark:border-stone-800"
+        >
+          <div
+            class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover"
+            data-alt="A beautifully plated pasta dish at Trattoria del Ponte"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsjnRBcBGt3Y1Vvjr7jMOw5gFzsYMQ0oX9wf47IF4s6jTJZ2BVSufaueTuTggt1S0ciqxMYL_i04l2OfCL1Qxadk8lRnrwdC9nd5zRL5UkiEkhLOcHY1nc7-HtOc330Po_eqbuuMF1rvtQXZ2gSEvW1yDpWCThA2lzWn-mRrQ-5PSYmNBzrAlmjLYrptnD2vLLeAxZi-yY13XVgVCDx1wKTLEI2Rw1wnTFtm8Dymj79UBLrvi6V7xyju_1PYckBpUSFvMJ2XcMqnE');
+            "
+          ></div>
+          <div
+            class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+          >
+            <div class="flex justify-between items-start">
+              <p
+                class="text-stone-900 dark:text-stone-100 text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                Trattoria del Ponte
+              </p>
+              <span
+                class="text-sm font-medium text-green-600 dark:text-green-400 bg-green-100 dark:bg-green-900/50 py-0.5 px-2 rounded-full"
+                >Open</span
+              >
+            </div>
+            <p
+              class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal"
+            >
+              Italian • $$ • 0.5 miles away
+            </p>
+            <div
+              class="flex items-center gap-1 text-stone-500 dark:text-stone-400"
+            >
+              <span
+                class="material-symbols-outlined text-amber-500 text-xl"
+                style="font-variation-settings: 'FILL' 1"
+                >star</span
+              >
+              <p class="text-base font-normal leading-normal">
+                <span class="font-bold text-stone-800 dark:text-stone-200"
+                  >4.5</span
+                >
+                (210 reviews)
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 -->
+        <div
+          class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-white dark:bg-background-dark shadow-sm overflow-hidden border border-stone-200 dark:border-stone-800"
+        >
+          <div
+            class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover"
+            data-alt="A gourmet burger and fries at The Golden Spoon"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAH8hsOjrf75liNfHKCA_gdNcYAUeVo6LsFb5t0greMcUqSr4jgOnb21WqK9OxAJAcXqn11v7_OdTp1hwDl0QQBbMpxtimy39I7VksZJr-YD42r3CZ2GuGAyFqhEpYTd1gLRQy0voaBT_5-zeSxVE7ceNbl3QJx68tFhNoasG_4LYiVQs7QBbTWFNbm-23YRVdx-km-xqAxsin2SjFsLHQWRdf1b6LR1ooBsw4cGWJDGAJBmG7JUl8okwssvJGqvkWWd0Ou06kSGoM');
+            "
+          ></div>
+          <div
+            class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+          >
+            <div class="flex justify-between items-start">
+              <p
+                class="text-stone-900 dark:text-stone-100 text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                The Golden Spoon
+              </p>
+              <span
+                class="text-sm font-medium text-red-600 dark:text-red-400 bg-red-100 dark:bg-red-900/50 py-0.5 px-2 rounded-full"
+                >Booked</span
+              >
+            </div>
+            <p
+              class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal"
+            >
+              American • $$$ • 1.2 miles away
+            </p>
+            <div
+              class="flex items-center gap-1 text-stone-500 dark:text-stone-400"
+            >
+              <span
+                class="material-symbols-outlined text-amber-500 text-xl"
+                style="font-variation-settings: 'FILL' 1"
+                >star</span
+              >
+              <p class="text-base font-normal leading-normal">
+                <span class="font-bold text-stone-800 dark:text-stone-200"
+                  >4.8</span
+                >
+                (350 reviews)
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 -->
+        <div
+          class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-white dark:bg-background-dark shadow-sm overflow-hidden border border-stone-200 dark:border-stone-800"
+        >
+          <div
+            class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover"
+            data-alt="Assorted sushi rolls at Sakura Blossom"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYseHgr4KQNy2mqkL26iOy0-2wUs7nFxPTGgdfT1CTMUwBzQhRQwjjnQZ-ThSPDPm75NPLcoEgFTQ36jdeuJANLkNqJIK6DtNAThrZT67lb-OPTM0IDDTM6-E8eWYwBMnIMpQSca4pZpjHKHPlzMLqrXeofFpLQMnisEWlUU4PKbJboulXIwGa6Iit0pKiiOe3NlyT5CKo3ASSgyeziueBU7kV0zwPN0Y1EgfQexQCBCNkxHIuTX_ngJkx9xSNpfI7c_4tAFbExxE');
+            "
+          ></div>
+          <div
+            class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+          >
+            <div class="flex justify-between items-start">
+              <p
+                class="text-stone-900 dark:text-stone-100 text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                Sakura Blossom
+              </p>
+              <span
+                class="text-sm font-medium text-green-600 dark:text-green-400 bg-green-100 dark:bg-green-900/50 py-0.5 px-2 rounded-full"
+                >Open</span
+              >
+            </div>
+            <p
+              class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal"
+            >
+              Japanese • $$$ • 2.5 miles away
+            </p>
+            <div
+              class="flex items-center gap-1 text-stone-500 dark:text-stone-400"
+            >
+              <span
+                class="material-symbols-outlined text-amber-500 text-xl"
+                style="font-variation-settings: 'FILL' 1"
+                >star</span
+              >
+              <p class="text-base font-normal leading-normal">
+                <span class="font-bold text-stone-800 dark:text-stone-200"
+                  >4.7</span
+                >
+                (180 reviews)
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- Card 4 -->
+        <div
+          class="flex flex-col items-stretch justify-start rounded-xl @xl:flex-row @xl:items-start bg-white dark:bg-background-dark shadow-sm overflow-hidden border border-stone-200 dark:border-stone-800"
+        >
+          <div
+            class="w-full bg-center bg-no-repeat aspect-[16/10] bg-cover"
+            data-alt="Spicy tacos on a platter at El Fuego"
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBh6crkuZ_xUfn-428a74MtmMruXf60njKEXS-CmcdvvNjd_SzoY6m_-yCWrrEg6sSIWuIONmCzPGYx9wSRsluAujgtA9lLYwakShA1uIGWKO-VTTtvDKzdcTjbdKs6IuUsIK9nmPxvnHXK3LoXWvsDi70DmlWYeeF7NQcQ2W5G_V8xjHIH7oAaQW9J8GTYNdtxNg71ZhTFaA_0vGIIeEaNStDtQdvsQfS7KwJRKt4co-chp5rf2h9ChAOhqUn0fE17sRY0vSllx0U');
+            "
+          ></div>
+          <div
+            class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 p-4"
+          >
+            <div class="flex justify-between items-start">
+              <p
+                class="text-stone-900 dark:text-stone-100 text-lg font-bold leading-tight tracking-[-0.015em]"
+              >
+                El Fuego
+              </p>
+              <span
+                class="text-sm font-medium text-stone-500 dark:text-stone-400 bg-stone-100 dark:bg-stone-800 py-0.5 px-2 rounded-full"
+                >Closed</span
+              >
+            </div>
+            <p
+              class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal"
+            >
+              Mexican • $$ • 0.8 miles away
+            </p>
+            <div
+              class="flex items-center gap-1 text-stone-500 dark:text-stone-400"
+            >
+              <span
+                class="material-symbols-outlined text-amber-500 text-xl"
+                style="font-variation-settings: 'FILL' 1"
+                >star</span
+              >
+              <p class="text-base font-normal leading-normal">
+                <span class="font-bold text-stone-800 dark:text-stone-200"
+                  >4.6</span
+                >
+                (295 reviews)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+.topRouteContinaer {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 10px;
+}
+
+.xcvsdfsdfsdfsdfs {
+  padding-top: 80px;
+}
+
+@media only screen and (max-width: 750px) {
+  .topRouteContinaer {
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media only screen and (max-width: 550px) {
+  .mblbkngfrm::after {
+    content: "";
+    width: 100%;
+    height: 100px;
+    background-image: linear-gradient(180deg, black, transparent);
+    position: absolute;
+  }
+  /* .xcvsdfsdfsdfsdfs {
+    padding-top: 80px;
+  } */
+}
+@media only screen and (max-width: 375px) {
+  .xcvsdfsdfsdfsdfs {
+    padding-top: 250px !important;
+  }
+}

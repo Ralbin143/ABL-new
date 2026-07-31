@@ -1,0 +1,121 @@
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: inherit;
+}
+
+.header-menu {
+  display: flex;
+
+  /* gap: 22px; */
+  font-weight: 400;
+  color: white;
+}
+
+.header-menu div {
+  min-width: 120px;
+  text-align: center;
+}
+.header-menu div:hover {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.banner-image {
+  width: 100%;
+  height: 900px;
+  object-fit: cover;
+}
+
+.banner-image-container {
+  position: relative;
+}
+
+.banner-image-container::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 600px;
+
+  background-image: linear-gradient(0deg, black, transparent);
+}
+
+.home-booking-form {
+  position: relative;
+  padding-top: 150px;
+
+  display: flex;
+  justify-content: space-between;
+
+  align-items: start;
+}
+
+.banner-image-containerx {
+  position: relative;
+}
+
+.userAvatarClass {
+  /* border: 1px solid white; */
+  padding: 5px 10px;
+  border-radius: 7px;
+  cursor: pointer;
+  background: #ffffff2b;
+}
+.userAvatarClass:hover {
+  background: #ffffff2b;
+}
+.mblbkngfrm {
+  background: black;
+  width: 350px;
+  z-index: 3;
+}
+
+.xheader:after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 180px;
+  z-index: -1;
+  top: 0;
+  background-image: linear-gradient(
+    rgba(0, 0, 0, 1) 0%,
+    rgba(0, 0, 0, 0.84) 20%,
+    rgba(0, 0, 0, 0) 100%
+  );
+}
+
+@media only screen and (max-width: 750px) {
+  .header-menu {
+    display: none;
+  }
+
+  .home-booking-form {
+    flex-direction: column;
+    gap: 20px;
+    /* position: absolute; */
+    width: 100%;
+    top: 10px;
+    left: 50%;
+    transform: translate(-50%);
+  }
+  .mnuhdrusrtxt {
+    display: none;
+  }
+  .mblherotextcntnr {
+    display: none;
+  }
+  .mblbkngfrm {
+    width: 100%;
+  }
+  .userAvatarClass {
+    background: none;
+  }
+  .userAvatarClass:hover {
+    background: none;
+  }
+}

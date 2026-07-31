@@ -1,0 +1,33 @@
+.bbookdrive {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+.profileTabsContainer {
+  display: flex;
+  flex-direction: row;
+}
+.agreementTextFont li,
+.agreementTextFont p {
+  font-size: 14px;
+  line-height: 28px;
+}
+
+.list-style-dash {
+  list-style-type: none;
+  padding-left: 0;
+}
+.list-style-dash > li::before {
+  content: "- ";
+}
+
+@media only screen and (max-width: 700px) {
+  .profileTabsContainer {
+    flex-direction: column;
+  }
+  .bbookdrive {
+    flex-direction: column;
+  }
+}

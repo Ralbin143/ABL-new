@@ -1,0 +1,11 @@
+export { default as Home } from "./pages/Home";
+export { default as Reservation } from "./pages/Reservation";
+export { default as Vehicles } from "./pages/Vehicles";
+export { default as ReviewBooking } from "./pages/ReviewBooking";
+export { default as BookRide } from "./pages/BookRide";
+export { default as Payment } from "./pages/Payment";
+export { default as NewPayment } from "./pages/NewPayment";
+export { default as Success } from "./pages/Success";
+export { default as Packages } from "./pages/Packages";
+export { default as Package_ViewPage } from "./pages/Package_ViewPage";
+export { default as ReferAndEarn } from "./pages/ReferAndEarn";

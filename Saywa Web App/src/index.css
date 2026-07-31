@@ -1,0 +1,116 @@
+* {
+  font-family: "Poppins";
+  font-size: 16px;
+}
+.ant-modal-content {
+  background-color: #1e1e1e !important;
+  color: white;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+  /* Firefox */
+}
+
+a {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  background: black !important;
+  color: #dcdcdc !important;
+}
+
+section {
+  padding: 60px 0;
+}
+
+:where(.css-pr0fja).ant-picker .ant-picker-input > input {
+  color: rgb(255 255 255 / 88%) !important;
+}
+
+.ant-modal-close-x {
+  color: white; /* red */
+  font-size: 18px;
+}
+
+.ant-modal-close:hover .ant-modal-close-x {
+  color: white;
+}
+
+/* ===== Wrapper ===== */
+.custom-segmented {
+  background-color: #1c1c1c;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+/* ===== All items ===== */
+.custom-segmented .ant-segmented-item {
+  background: transparent;
+  color: #555;
+  font-weight: 500;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+/* ===== Label text ===== */
+.custom-segmented .ant-segmented-item-label {
+  padding: 1px 14px;
+}
+
+/* ===== Selected item ===== */
+.custom-segmented .ant-segmented-item-selected {
+  background-color: #282828 !important; /* selected bg */
+  color: #ffffff !important; /* selected text */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Selected label ===== */
+.custom-segmented .ant-segmented-item-selected .ant-segmented-item-label {
+  color: #ffffff;
+}
+
+/* ===== Hover (unselected) ===== */
+.custom-segmented .ant-segmented-item:not(.ant-segmented-item-selected):hover {
+  /* background-color: #b5b5b5; */
+  background: transparent !important;
+  color: #282828 !important;
+}
+
+/* ===== Active (on click) ===== */
+.custom-segmented .ant-segmented-item:active {
+  transform: scale(0.96);
+}
+
+/* ===== Disabled item ===== */
+.custom-segmented .ant-segmented-item-disabled {
+  background-color: #f5f5f5;
+  color: #bfbfbf;
+  cursor: not-allowed;
+}
+
+/* ===== Disabled selected ===== */
+.custom-segmented .ant-segmented-item-selected.ant-segmented-item-disabled {
+  background-color: #d9d9d9;
+  color: #8c8c8c;
+}
+
+/* ===== Focus (keyboard navigation) ===== */
+.custom-segmented .ant-segmented-item:focus-visible {
+  outline: 2px solid #b5b5b5;
+  outline-offset: 2px;
+}
+
+/* ===== Moving indicator (optional) ===== */
+.custom-segmented .ant-segmented-thumb {
+  background-color: #282828;
+  border-radius: 10px;
+}

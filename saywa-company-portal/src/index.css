@@ -1,0 +1,129 @@
+:root {
+  /* All Black Limo — matched to allblacklimoseattle.com */
+  --ink: #0b0b0c;
+  --ink-soft: #111111;
+  --ink-mid: #1a1a1a;
+  --panel: #ffffff;
+  --panel-raised: #ffffff;
+  --panel-soft: #f7f7f7;
+  --line: rgba(0, 0, 0, 0.1);
+  --line-strong: rgba(0, 0, 0, 0.16);
+  --gold: #b8862f;
+  --gold-bright: #e5bb73;
+  --gold-deep: #966f2a;
+  --gold-glow: rgba(184, 134, 47, 0.28);
+  --gold-soft: rgba(229, 187, 115, 0.16);
+  --text: #111111;
+  --text-muted: #5c5c5c;
+  --text-on-dark: #ffffff;
+  --text-muted-on-dark: rgba(255, 255, 255, 0.68);
+  --success: #2f9e6b;
+  --warn: #c4922a;
+  --danger: #c4453a;
+  --radius: 10px;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Montserrat", system-ui, sans-serif;
+  --shadow: 0 18px 44px rgba(0, 0, 0, 0.12);
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--panel-soft);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.portal-header h1,
+.login-brand-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+a {
+  color: var(--gold);
+}
+
+/* Google Places dropdown above Ant Design layers */
+.pac-container {
+  z-index: 10000 !important;
+  background: #fff !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 10px !important;
+  box-shadow: var(--shadow) !important;
+  font-family: var(--font-body) !important;
+}
+
+.pac-item {
+  border-top: 1px solid var(--line) !important;
+  color: var(--text) !important;
+  padding: 8px 12px !important;
+}
+
+.pac-item:hover,
+.pac-item-selected {
+  background: var(--gold-soft) !important;
+}
+
+.pac-item-query,
+.pac-matched {
+  color: var(--gold-deep) !important;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes softPulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes goldShimmer {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}

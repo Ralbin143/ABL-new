@@ -1,0 +1,95 @@
+.mobImg {
+  width: 50vw;
+  height: 50vh;
+  object-fit: cover;
+}
+
+.signContainer {
+  width: 400px;
+  height: 300px;
+}
+
+.veh-dtls-container {
+  border-radius: 10px;
+  /* margin-top: 10px; */
+  /* margin-bottom: 10px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.veh-dtls-container:hover {
+  transform: scale(1.015);
+  transition: 1s;
+}
+
+.monbhiddss {
+  display: flex;
+  flex-direction: column;
+
+  text-align: left;
+}
+
+.select-vehicle-image {
+  border-radius: 5px;
+  /* height: 150px; */
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.vhllistviewimagecontainer {
+  width: 100%;
+  /* width: 100%; */
+}
+
+.vehStopContainer {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #181818;
+  gap: 10px;
+  height: 100%;
+  /* padding-right: 10px; */
+}
+@media only screen and (max-width: 900px) {
+  .vehStopContainer {
+    flex-direction: column;
+  }
+  .veh-dtls-container {
+    flex-direction: column;
+  }
+
+  .vhllistviewimagecontainer {
+    width: 100%;
+  }
+
+  .select-vehicle-image {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .signContainer {
+    width: 400px;
+    height: 300px;
+  }
+
+  .monbhiddss {
+    width: 100%;
+  }
+
+  .moverflow {
+    overflow-y: auto;
+  }
+
+  .mobColRow {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobImg {
+    width: 100% !important;
+    object-fit: contain;
+  }
+}

@@ -1,0 +1,84 @@
+/* Reset almost all default AntD DatePicker styles */
+.plain-date-picker.ant-picker {
+  all: unset;
+  display: inline-block;
+  width: auto;
+  background: none;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+  cursor: text;
+}
+
+/* remove icons (calendar, clear) */
+.plain-date-picker .ant-picker-suffix,
+.plain-date-picker .ant-picker-clear {
+  /* display: none !important; */
+  color: white;
+}
+
+/* reset input text */
+.plain-date-picker input {
+  all: unset;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  width: auto;
+}
+
+/* disable hover/focus borders */
+.plain-date-picker:hover,
+.plain-date-picker:focus,
+.plain-date-picker.ant-picker-focused {
+  border: none;
+  box-shadow: none;
+}
+
+/* Popup Styles */
+.ant-picker-dropdown .ant-picker-panel-container {
+  background-color: #4e4e4e !important;
+  border-radius: 10px;
+}
+.ant-picker-dropdown .ant-picker-header {
+  background-color: #000 !important;
+  color: #ffffff !important;
+}
+.ant-picker-dropdown .ant-picker-header button {
+  color: #ffffff !important;
+}
+
+/* Selected day cell */
+.ant-picker-cell-in-view.ant-picker-cell:hover .ant-picker-cell-inner {
+  background-color: #e0f2fe !important; /* light blue hover */
+  color: #4f6e0c !important;
+  border-radius: 60px;
+}
+
+.ant-picker-cell-in-view.ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: #000 !important;
+  color: white !important;
+  border-radius: 60px;
+}
+.ant-picker-cell-in-view.ant-picker-cell-today .ant-picker-cell-inner::before {
+  border: 1px solid #ffffff !important;
+}
+
+.ant-picker-cell-disabled > .ant-picker-cell-inner {
+  background: lightgrey;
+  color: grey;
+}
+
+.ant-picker-cell-inner {
+  color: white;
+}
+/* 🚫 Disabled dates */
+.custom-date-picker .ant-picker-dropdown .ant-picker-cell-disabled {
+  color: #ea5f02 !important;
+  background-color: #af066b !important;
+  opacity: 0.6;
+}
+
+.plain-date-picker input::placeholder {
+  color: #999 !important; /* Change this to your desired color */
+  opacity: 1; /* Ensures full opacity in some browsers */
+}

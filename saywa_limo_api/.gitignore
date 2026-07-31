@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+cert/
+public/uploads/
+tmp/
+logs/
+coverage/
+.DS_Store
+
+# Secrets / credentials — never commit
+*firebase-adminsdk*.json
+client_secret*.json
+credentials.json
+google_cal.json
+token.json
+**/serviceAccount*.json

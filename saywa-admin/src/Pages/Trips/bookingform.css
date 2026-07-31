@@ -1,0 +1,177 @@
+.bookingSelectorParent {
+  position: relative;
+}
+
+.bookingSelectorParent::after {
+  content: "";
+  background-color: black;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%);
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  width: 10px;
+  height: 10px;
+}
+
+.reserveButtonHome {
+  background: #c29c66;
+  padding: 10px 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.pickupContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.pkp-container {
+  background-color: #1e1e1e;
+  padding: 10px;
+  border-radius: 5px;
+  color: #f0f2f7;
+  display: flex;
+  justify-content: space-between;
+}
+
+.emptyInput {
+  width: 100%;
+  padding: 10px;
+  background-color: inherit;
+  border: inherit;
+  color: white;
+}
+.emptyInputDate {
+  border: none;
+  background-color: inherit;
+  color: white !important;
+}
+
+.emptyInput::placeholder {
+  color: darkgrey;
+  /* Set the desired color */
+}
+
+.emptyInput:focus {
+  outline: none;
+  background: transparent;
+}
+.emptyInputDate::selection {
+  outline: none;
+  background: transparent;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset; /* your background color */
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px transparent inset; /* optional for focus */
+}
+
+.loginInputPassword:-webkit-autofill {
+  -webkit-text-fill-color: #fff;
+}
+
+.loginInputPassword:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff;
+}
+.custom-time-picker {
+  background-color: #1e1e1e;
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+.custom-time-picker:focus {
+  border: none;
+  outline: none;
+}
+
+/* Style the dropdown (options) */
+select option {
+  background-color: #1e1e1e; /* Background color of each option */
+  color: #fff; /* Text color of each option */
+  padding: 5px 10px; /* Spacing inside each option */
+  border: none;
+  outline: none;
+  padding: 10px;
+}
+
+/* Style the dropdown arrow (optional) */
+select::-ms-expand {
+  display: none; /* Hide the default arrow in IE */
+}
+
+select::after {
+  content: "\25BC"; /* Unicode character for a down arrow */
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  /* Add any other styles you want for the arrow */
+}
+.css-1u23akw-MuiButtonBase-root-MuiPickersDay-root.Mui-selected {
+  color: #fff !important ;
+  background-color: #000 !important;
+  font-weight: 500;
+}
+/* .css-1u23akw-MuiButtonBase-root-MuiPickersDay-root.Mui-focused { */
+.css-1uu6ptx-MuiInputBase-root-MuiOutlinedInput-root {
+  outline: none !important;
+}
+.css-1yq5fb3-MuiButtonBase-root-MuiIconButton-root {
+  color: white;
+  background-color: red;
+}
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker .ant-picker-suffix {
+  color: white !important;
+}
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker:hover,
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker-focused {
+  border-color: red !important;
+}
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker {
+  color: #ffffff !important;
+  /* position: relative; */
+  display: inline-flex;
+  align-items: center;
+  background: #1e1e1e !important;
+  border: none !important;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: none !important;
+}
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker-dropdown
+  .ant-picker-cell-in-view.ant-picker-cell-selected
+  .ant-picker-cell-inner,
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker-dropdown
+  .ant-picker-cell-in-view.ant-picker-cell-range-start
+  .ant-picker-cell-inner,
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker-dropdown
+  .ant-picker-cell-in-view.ant-picker-cell-range-end
+  .ant-picker-cell-inner {
+  color: #fff;
+  background: #000000;
+  border-radius: 30px;
+}
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker-dropdown
+  .ant-picker-cell-in-view.ant-picker-cell-today
+  .ant-picker-cell-inner::before {
+  border: 1px solid #000 !important;
+  border-radius: 14px !important;
+}
+:where(.css-dev-only-do-not-override-pr0fja).ant-picker
+  .ant-picker-input
+  > input {
+  color: white !important;
+}
+@media only screen and (max-width: 900px) {
+  .pickupContainer {
+    flex-direction: column;
+  }
+}
